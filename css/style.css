@@ -1,0 +1,74 @@
+/* Custom styles for AI & Tech Training site */
+:root{--brand:#0d6efd;--muted:#6c757d;}
+body{font-family: Arial, Helvetica, sans-serif; background:#f8f9fb; color:#222;}
+.navbar-brand{font-weight:700}
+.hero{
+  /* background image with a semi-opaque brand gradient overlay for contrast */
+  background-image: linear-gradient(90deg, rgba(13,110,253,0.55), rgba(13,110,253,0.25)), url("../image/1.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding:64px 0;
+  color: #fff;
+}
+.hero .lead{font-size:1.125rem;color:rgba(255,255,255,0.9)}
+
+/* Carousel styles for the hero */
+.hero .carousel{padding:24px 0}
+.hero-carousel-img{width:100%;height:480px;object-fit:cover;display:block}
+@media (max-width:992px){
+  .hero-carousel-img{height:360px}
+}
+@media (max-width:576px){
+  .hero-carousel-img{height:220px}
+}
+.carousel-caption{right:50%;left:5%;transform:none;max-width:560px}
+.carousel-caption h1{font-size:2rem}
+.carousel-caption h3{font-size:1.25rem}
+.carousel-caption p{opacity:0.95}
+.carousel-caption .btn{margin-right:8px}
+.carousel-indicators [data-bs-target]{width:10px;height:10px;border-radius:50%}
+@media (max-width:576px){
+  .carousel-caption{left:15px;right:15px;text-align:center}
+  .carousel-caption h1{font-size:1.4rem}
+  .carousel-caption h3{font-size:1.05rem}
+}
+.course-card{transition:transform .18s ease,box-shadow .18s ease}
+.course-card:hover{transform:translateY(-6px);box-shadow:0 8px 30px rgba(13,110,253,0.08)}
+/* Instructor cards hover/focus */
+.instructor-card{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;cursor:pointer;border:1px solid transparent}
+.instructor-card:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(13,110,253,0.12);border-color:rgba(13,110,253,0.08)}
+.instructor-card:focus{outline:2px solid rgba(13,110,253,0.12);outline-offset:4px}
+.instructor-card img{transition:transform .18s ease}
+.instructor-card:hover img{transform:scale(1.06)}
+.card-badge{position:absolute;top:12px;right:12px;background:var(--brand);color:#fff;padding:4px 8px;border-radius:999px;font-size:.75rem}
+.section-title{margin:32px 0 18px}
+footer{padding:32px 0;background:#fff;margin-top:48px;border-top:1px solid #e9ecef}
+/* Responsive tweaks */
+@media (max-width:576px){.hero{padding:36px 0}.hero h1{font-size:1.6rem}}
+
+/* Hero image */
+.hero-img{
+  max-width:460px; /* increased size for larger layout */
+  height:auto;
+  display:inline-block;
+  border:6px solid rgba(255,255,255,0.95); /* framed white border */
+  border-radius:12px;
+  box-shadow:0 12px 30px rgba(0,0,0,0.25);
+}
+
+/* Responsive: scale hero image down on smaller viewports */
+@media (max-width:768px){
+  .hero-img{max-width:360px}
+}
+@media (max-width:576px){
+  .hero-img{max-width:280px}
+}
+
+/* Form helpers */
+.is-invalid{border-color:#dc3545}
+.invalid-feedback{color:#dc3545}
+/* Utility */
+.mb-24{margin-bottom:24px}
+.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+
