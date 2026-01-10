@@ -27,7 +27,7 @@
     <div class="d-flex ms-auto">
       <a class="btn btn-primary" href="#enroll" role="button" aria-label="Enroll now">Enroll</a>
     </div>
-  </div>k
+  </div>
 </nav>
 
 <header class="hero">
@@ -142,11 +142,11 @@
     <h2 class="section-title">Contact & Enroll</h2>
     <div class="row">
       <div class="col-md-6">
-        <form id="contact-form" novalidate aria-describedby="form-instructions">
+        <form id="contact-form" novalidate aria-describedby="form-instructions" action="contact.php">
           <p id="form-instructions" class="visually-hidden">Use this form to contact us about courses and enrollment. Required fields are marked.</p>
           <div class="mb-3">
             <label for="name" class="form-label">Name</label>
-            <input id="name" name="name" class="form-control" required autocomplete="name" aria-required="true">
+            <input id="name" name="fullname" class="form-control" required autocomplete="fullname" aria-required="true">
             <div class="invalid-feedback">Please enter your name.</div>
           </div>
           <div class="mb-3">
